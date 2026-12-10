@@ -1,0 +1,86 @@
+{
+  "created_at": "2026-12-06T18:20:51.083355+00:00",
+  "project": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio",
+  "idea": {
+    "title": "Beyond the Frame",
+    "angle": "Reveal how geometry, light, and structure shape a visual world.",
+    "audience": "General audience; explicitly not made for kids",
+    "visual_language": "High-contrast architectural motion, kinetic symmetry, restrained gold and blue palette.",
+    "safety": "Original procedural graphics; no child-directed framing or copyrighted assets.",
+    "identity": {
+      "name": "Beyond the Frame | ما وراء المشهد",
+      "audience": "general-audience",
+      "made_for_kids": false,
+      "style": "cinematic design and visual investigations",
+      "description": "Explore architecture, design, technology, and visual transformations. Original cinematic productions reveal how ideas, systems, and everyday places are built.",
+      "blocked_themes": [
+        "children",
+        "kids",
+        "preschool",
+        "nursery",
+        "toy review",
+        "cartoon for children"
+      ],
+      "approved_formats": [
+        "architecture",
+        "design systems",
+        "technology",
+        "engineering",
+        "visual storytelling",
+        "procedural art"
+      ]
+    },
+    "blocked_themes": [
+      "children",
+      "kids",
+      "preschool",
+      "nursery",
+      "toy review",
+      "cartoon for children"
+    ]
+  },
+  "video": {
+    "path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\beyond-the-frame-20261206-181925.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 48,
+    "codec": "H.264",
+    "container": "MP4",
+    "audio": "No audio track"
+  },
+  "policy": {
+    "requirements": {
+      "container": "MP4 (H.264)",
+      "resolution": "1920x1080 or better",
+      "frame_rate": "24-60 fps",
+      "audio": "Stereo or mono AAC, 44.1/48 kHz",
+      "aspect_ratio": "16:9",
+      "rights": "100% original or properly licensed assets",
+      "audience": "General audience; no made-for-kids designation unless genuinely applicable",
+      "safety": "No misleading metadata, spam, sexual, hateful, violent, or policy-evading content"
+    },
+    "issues": [],
+    "compliant": true,
+    "copyright_review_required": true,
+    "monetization_note": "Monetization depends on YouTube's policies, channel review, and YPP eligibility."
+  },
+  "recommended_publish_slots": [
+    "2026-12-06T18:30:00+00:00",
+    "2026-12-06T19:30:00+00:00",
+    "2026-12-06T20:30:00+00:00",
+    "2026-12-06T21:30:00+00:00"
+  ],
+  "timezone": "UTC",
+  "publish": {
+    "status": "ready_for_review",
+    "automatically_publish": false,
+    "note": "OAuth credentials and explicit PUBLISH=true are required for upload."
+  },
+  "next_actions": [
+    "Review the MP4.",
+    "Add a human-reviewed script and description if desired.",
+    "Create OAuth credentials only if you choose to publish.",
+    "Upload privately or unlisted first."
+  ]
+}

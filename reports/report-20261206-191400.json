@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-12-06T19:14:00.114724+00:00",
+  "project": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio",
+  "idea": {
+    "title": "What Makes a Public Space Feel Welcoming?",
+    "angle": "Use real public spaces to examine seating, shade, scale, and pedestrian access.",
+    "format": "On-location design investigation",
+    "footage_query": "urban public space architecture",
+    "audience": "General audience; not made for kids",
+    "identity": "Beyond the Frame | ما وراء المشهد",
+    "safety": "Real-world footage only; no cartoon, animation, or AI-generated scene substitution."
+  },
+  "production": {
+    "status": "blocked_waiting_for_real_footage",
+    "footage_fetch": {
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/5/5d/The_Story_of_Folic_Acid_Fortification.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "footage_manifest": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\footage\\manifest.json",
+    "footage_clip_count": 0,
+    "blocker": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/5/5d/The_Story_of_Folic_Acid_Fortification.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "no_synthetic_or_cartoon_scenes": true
+  },
+  "video": null,
+  "narration": {
+    "status": "not_created"
+  },
+  "source_attributions": [],
+  "ai_router": {
+    "configured_providers": [],
+    "status": "not_configured"
+  },
+  "policy": {
+    "compliant": false,
+    "issues": [
+      "No video exported; add rights-cleared real-world footage first."
+    ],
+    "copyright_review_required": true,
+    "monetization_note": "YPP eligibility and monetization are determined by YouTube, not this pipeline."
+  },
+  "performance_analysis": {
+    "status": "insufficient_data",
+    "summary": "No YouTube Analytics rows were available; a video-specific diagnosis is not possible yet.",
+    "diagnoses": [],
+    "caveat": "Import Analytics data after a video has enough impressions and watch history."
+  },
+  "next_video_improvement_plan": [
+    "Collect enough impressions and watch history before attributing low views to a title, thumbnail, or retention issue.",
+    "Keep the real-footage documentary format varied by changing location, question, or visual evidence."
+  ],
+  "analytics_data": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\data\\youtube_analytics.csv",
+  "recommended_publish_slots": [
+    "2026-12-06T18:30:00+00:00",
+    "2026-12-06T19:30:00+00:00",
+    "2026-12-06T20:30:00+00:00",
+    "2026-12-06T21:30:00+00:00"
+  ],
+  "publish": {
+    "status": "awaiting_owner_oauth_and_private_publish_opt_in",
+    "automatically_publish": false,
+    "privacy": "private",
+    "note": "OAuth and PUBLISH=true plus AUTO_PUBLISH_PRIVATE=true are required; public publishing is not supported."
+  },
+  "next_actions": [
+    "Review the selected source's uploader and license terms before any public reuse.",
+    "Review the edit and its attribution.",
+    "Run py src\\sync_analytics.py to refresh actual YouTube Analytics after owner-authorized OAuth setup.",
+    "Private automatic uploads require OAuth, PUBLISH=true, and AUTO_PUBLISH_PRIVATE=true."
+  ]
+}

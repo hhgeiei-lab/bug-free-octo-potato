@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {"name": "gemini", "protocol": "openai", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "api_key_env": "GEMINI_API_KEY", "model_env": "GEMINI_MODEL"},
+    {"name": "openrouter", "protocol": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL"},
+    {"name": "openrouter-deepseek", "protocol": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL_DEEPSEEK"},
+    {"name": "openrouter-qwen", "protocol": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL_QWEN"},
+    {"name": "openrouter-llama", "protocol": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL_LLAMA"},
+    {"name": "openrouter-gemini", "protocol": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL_GEMINI"},
+    {"name": "groq", "protocol": "openai", "base_url": "https://api.groq.com/openai/v1", "api_key_env": "GROQ_API_KEY", "model_env": "GROQ_MODEL"},
+    {"name": "huggingface", "protocol": "openai", "base_url": "https://router.huggingface.co/v1", "api_key_env": "HF_TOKEN", "model_env": "HF_MODEL"},
+    {"name": "together", "protocol": "openai", "base_url": "https://api.together.xyz/v1", "api_key_env": "TOGETHER_API_KEY", "model_env": "TOGETHER_MODEL"},
+    {"name": "fireworks", "protocol": "openai", "base_url": "https://api.fireworks.ai/inference/v1", "api_key_env": "FIREWORKS_API_KEY", "model_env": "FIREWORKS_MODEL"},
+    {"name": "mistral", "protocol": "openai", "base_url": "https://api.mistral.ai/v1", "api_key_env": "MISTRAL_API_KEY", "model_env": "MISTRAL_MODEL"},
+    {"name": "cohere", "protocol": "cohere", "base_url": "https://api.cohere.com/v2", "api_key_env": "COHERE_API_KEY", "model_env": "COHERE_MODEL"},
+    {"name": "deepseek", "protocol": "openai", "base_url": "https://api.deepseek.com", "api_key_env": "DEEPSEEK_API_KEY", "model_env": "DEEPSEEK_MODEL"},
+    {"name": "qwen", "protocol": "openai", "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1", "api_key_env": "DASHSCOPE_API_KEY", "model_env": "QWEN_MODEL"},
+    {"name": "cerebras", "protocol": "openai", "base_url": "https://api.cerebras.ai/v1", "api_key_env": "CEREBRAS_API_KEY", "model_env": "CEREBRAS_MODEL"},
+    {"name": "sambanova", "protocol": "openai", "base_url": "https://api.sambanova.ai/v1", "api_key_env": "SAMBANOVA_API_KEY", "model_env": "SAMBANOVA_MODEL"},
+    {"name": "cloudflare", "protocol": "openai", "base_url_env": "CLOUDFLARE_AI_BASE_URL", "api_key_env": "CLOUDFLARE_API_TOKEN", "model_env": "CLOUDFLARE_MODEL"},
+    {"name": "github_models", "protocol": "openai", "base_url": "https://models.github.ai/inference", "api_key_env": "GITHUB_TOKEN", "model_env": "GITHUB_MODEL"},
+    {"name": "openai", "protocol": "openai", "base_url": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY", "model_env": "OPENAI_MODEL"},
+    {"name": "anthropic", "protocol": "anthropic", "base_url": "https://api.anthropic.com/v1", "api_key_env": "ANTHROPIC_API_KEY", "model_env": "ANTHROPIC_MODEL"},
+    {"name": "ollama", "protocol": "openai", "base_url_env": "OLLAMA_BASE_URL", "base_url": "http://localhost:11434/v1", "api_key_env": "OLLAMA_API_KEY", "api_key_optional": true, "model_env": "OLLAMA_MODEL"}
+  ]
+}

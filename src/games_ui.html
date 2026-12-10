@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الألعاب — Turki Star</title>
+  <style>
+        body {
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        h1 {
+            color: #fbbf24;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+            margin-bottom: 25px;
+            font-size: 2.2rem;
+            text-align: center;
+        }
+        .royal-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            width: 100%;
+            padding: 25px;
+            background: linear-gradient(135deg, #1f2937, #111827);
+            border: 4px solid #fbbf24;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(251, 191, 36, 0.3), inset 0 0 15px rgba(251, 191, 36, 0.2);
+            position: relative;
+        }
+        .game-card {
+            background: rgba(17, 24, 39, 0.85);
+            border: 2px solid #d97706;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .game-card:hover {
+            transform: translateY(-6px) scale(1.03);
+            border-color: #fbbf24;
+            box-shadow: 0 8px 24px rgba(251, 191, 36, 0.5);
+        }
+        .game-card:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+        .game-icon-container {
+            width: 90px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+            background: transparent;
+        }
+        .game-icon {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: transparent;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.4));
+        }
+        .game-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #fde68a;
+            text-align: center;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+        }
+        @keyframes handPulse {
+            0% { transform: translate(0, 0) scale(1); opacity: 0.9; }
+            50% { transform: translate(-10px, 10px) scale(1.15); opacity: 1; }
+            100% { transform: translate(0, 0) scale(1); opacity: 0.9; }
+        }
+        .hand-pointer {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            font-size: 28px;
+            animation: handPulse 2s infinite ease-in-out;
+            pointer-events: none;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.8));
+        }
+    </style>
+</head>
+<body>
+    <h1>🌟 استوديو ألعاب الحظ الملكي 🌟</h1>
+    <div class="royal-grid">
+        <!-- Row 1 -->
+        <div class="game-card" onclick="selectGame('UEFA')">
+            <div class="game-icon-container"><img src="assets/games/uefa.webp" class="game-icon" alt="UEFA"></div>
+            <div class="game-title">UEFA</div>
+            <div class="hand-pointer">👆</div>
+        </div>
+        <div class="game-card" onclick="selectGame('Greedy Star')">
+            <div class="game-icon-container"><img src="assets/games/greedy-star.webp" class="game-icon" alt="Greedy Star"></div>
+            <div class="game-title">Greedy Star</div>
+        </div>
+        <div class="game-card" onclick="selectGame('GreedyCat')">
+            <div class="game-icon-container"><img src="assets/games/greedycat.webp" class="game-icon" alt="GreedyCat"></div>
+            <div class="game-title">GreedyCat</div>
+        </div>
+        <!-- Row 2 -->
+        <div class="game-card" onclick="selectGame('Jackpot')">
+            <div class="game-icon-container"><img src="assets/games/jackpot.webp" class="game-icon" alt="Jackpot"></div>
+            <div class="game-title">Jackpot</div>
+        </div>
+        <div class="game-card" onclick="selectGame('Fishing')">
+            <div class="game-icon-container"><img src="assets/games/fishing.webp" class="game-icon" alt="Fishing"></div>
+            <div class="game-title">Fishing</div>
+        </div>
+        <div class="game-card" onclick="selectGame('Eliminate')">
+            <div class="game-icon-container"><img src="assets/games/eliminate.webp" class="game-icon" alt="Eliminate"></div>
+            <div class="game-title">Eliminate</div>
+        </div>
+        <!-- Row 3 -->
+        <div class="game-card" onclick="selectGame('Roulette')">
+            <div class="game-icon-container"><img src="assets/games/roulette.webp" class="game-icon" alt="Roulette"></div>
+            <div class="game-title">Roulette</div>
+        </div>
+        <div class="game-card" onclick="selectGame('Crash')">
+            <div class="game-icon-container"><img src="assets/games/crash.webp" class="game-icon" alt="Crash"></div>
+            <div class="game-title">Crash</div>
+        </div>
+        <div class="game-card" onclick="selectGame('Planet Hunt')">
+            <div class="game-icon-container"><img src="assets/games/planet-hunt.webp" class="game-icon" alt="Planet Hunt"></div>
+            <div class="game-title">Planet Hunt</div>
+        </div>
+    </div>
+    <script>
+        function selectGame(name) {
+            alert('تم اختيار لعبة: ' + name);
+        }
+    </script>
+</body>
+</html>

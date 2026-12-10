@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-12-08T23:37:36.199449+00:00",
+  "project": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio",
+  "channel_identity": "سينما الذكاء | AI Cinema Studio",
+  "idea": {
+    "title": "خطوة نحو القمة: قصة كفاح ملهمة",
+    "angle": "شاب يواجه الفشل المتكرر في مشروعه الناشئ، لكن إيمانه بنفسه يحول الهزيمة إلى إنجاز تاريخي.",
+    "audience": "General audience; not made for kids",
+    "content_mode": "fiction-film"
+  },
+  "story": {
+    "package_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-package-20261208-233736.json",
+    "script_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-script-20261208-233736.txt",
+    "story_id": "drama_success_journey",
+    "genre": "دراما تحفيزية وتطوير ذات",
+    "hook": "الفشل ليس نهاية الطريق، بل هو الشرارة الأولى لنجاح لا يُنسى.",
+    "story_authoring": {
+      "method": "original_local_story_seed",
+      "provider": null,
+      "model": null
+    },
+    "originality_note": "Created as a new fictional story for this channel."
+  },
+  "production": {
+    "status": "storyboard_ready_video_blocked",
+    "footage_fetch": {
+      "status": "failed",
+      "error": "No reusable video source was available. Optional Pexels/Pixabay fallback keys are not configured."
+    },
+    "footage_manifest": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\footage\\manifest.json",
+    "footage_clip_count": 0,
+    "visual_generation": "not_configured",
+    "visual_prompts_prepared": 5,
+    "visual_source_type": "no final visuals generated",
+    "blocker": "No reusable video source was available. Optional Pexels/Pixabay fallback keys are not configured.",
+    "no_cartoon_or_child_directed_content": true
+  },
+  "video": null,
+  "narration": {
+    "status": "generated",
+    "voice": "ar-SA-HamedNeural",
+    "path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-narration-20261208-233736.mp3",
+    "music": "not_added; no cleared score is available",
+    "sound_effects": "not_added; no cleared effects are available"
+  },
+  "source_attributions": [],
+  "ai_router": {
+    "configured_providers": [],
+    "story_authoring": {
+      "method": "original_local_story_seed",
+      "provider": null,
+      "model": null
+    },
+    "video_generation": "not_configured"
+  },
+  "policy": {
+    "compliant": false,
+    "issues": [
+      "No matching rights-cleared film footage is available; screenplay and shot prompts are not a finished video."
+    ],
+    "copyright_review_required": true,
+    "provenance_review_required_before_public_use": true,
+    "monetization_note": "YouTube determines monetization eligibility; no copyright or revenue outcome is guaranteed."
+  },
+  "performance_analysis": {
+    "status": "insufficient_data",
+    "summary": "No YouTube Analytics rows were available; a video-specific diagnosis is not possible yet.",
+    "diagnoses": [],
+    "caveat": "Import Analytics data after a video has enough impressions and watch history."
+  },
+  "next_video_improvement_plan": [
+    "Collect enough impressions and watch history before attributing low views to a title, thumbnail, or retention issue.",
+    "Test a different original premise and opening hook; do not infer performance from story genre alone."
+  ],
+  "analytics_data": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\data\\youtube_analytics.csv",
+  "recommended_publish_slots": [
+    "2026-12-08T18:30:00+00:00",
+    "2026-12-08T19:30:00+00:00",
+    "2026-12-08T20:30:00+00:00",
+    "2026-12-08T21:30:00+00:00"
+  ],
+  "publish": {
+    "status": "awaiting_owner_oauth_and_private_publish_opt_in",
+    "automatically_publish": false,
+    "privacy": "private",
+    "note": "The project does not publish automatically; owner-authorized OAuth and an explicit private-upload approval are required."
+  },
+  "next_actions": [
+    "Configure a licensed video-generation provider or add rights-cleared footage tagged for this story.",
+    "Add a licensed score/effects track only after documenting its rights; no effects or music were invented as a fallback.",
+    "Import YouTube Analytics after owner-authorized OAuth setup to diagnose CTR, retention, and reach.",
+    "No channel rename, profile upload, or public upload is performed by this local pipeline."
+  ]
+}

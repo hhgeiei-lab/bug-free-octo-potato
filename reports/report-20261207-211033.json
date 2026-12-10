@@ -1,0 +1,124 @@
+{
+  "created_at": "2026-12-07T21:10:33.462726+00:00",
+  "project": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio",
+  "channel_identity": "سينما الذكاء | AI Cinema Studio",
+  "idea": {
+    "title": "لقاء تحت المطر: قصة حب وتحدي",
+    "angle": "شاب وفتاة يجمعهما موقف إنساني صدفة تحت المطر، ليتحول التحدي الصغير إلى قصة حب ملهمة.",
+    "audience": "General audience; not made for kids",
+    "content_mode": "fiction-film"
+  },
+  "story": {
+    "package_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-package-20261207-211033.json",
+    "script_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-script-20261207-211033.txt",
+    "story_id": "tiktok_story_yt",
+    "genre": "دراما شبابية ورومانسية مؤثرة",
+    "hook": "في ليلة ممطرة، سقطت الأوراق واقتربت القلوب في ثوانٍ معدودة.",
+    "story_authoring": {
+      "method": "original_local_story_seed",
+      "provider": null,
+      "model": null
+    },
+    "originality_note": "Created as a new fictional story for this channel."
+  },
+  "production": {
+    "status": "ready_for_review",
+    "footage_fetch": {
+      "status": "not_needed"
+    },
+    "footage_manifest": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\footage\\manifest.json",
+    "footage_clip_count": 1,
+    "visual_generation": "not_configured",
+    "visual_prompts_prepared": 5,
+    "visual_source_type": "rights-cleared live-action footage",
+    "blocker": null,
+    "no_cartoon_or_child_directed_content": true
+  },
+  "video": {
+    "path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-tiktok_story_yt-20261207-211033.mp4",
+    "thumbnail_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-tiktok_story_yt-20261207-211033.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 10.0,
+    "codec": "H.264",
+    "container": "MP4",
+    "audio": "Reviewed narration only",
+    "source": "rights-cleared live-action source footage",
+    "source_clip_count": 1,
+    "visual_representation": "Real sourced footage; the project does not currently generate video scenes with AI."
+  },
+  "narration": {
+    "status": "generated",
+    "voice": "ar-SA-HamedNeural",
+    "path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\film-narration-20261207-211033.mp3",
+    "music": "not_added; no cleared score is available",
+    "sound_effects": "not_added; no cleared effects are available"
+  },
+  "source_attributions": [
+    {
+      "title": "لقاء تحت المطر",
+      "provider": "local",
+      "creator": "studio",
+      "license": "original",
+      "license_url": "",
+      "source_url": "",
+      "attribution": "Original generated cinematic footage"
+    }
+  ],
+  "ai_router": {
+    "configured_providers": [],
+    "story_authoring": {
+      "method": "original_local_story_seed",
+      "provider": null,
+      "model": null
+    },
+    "video_generation": "not_configured"
+  },
+  "policy": {
+    "requirements": {
+      "container": "MP4 (H.264)",
+      "resolution": "1920x1080 or better",
+      "frame_rate": "24-60 fps",
+      "audio": "Optional; exported videos are silent unless a cleared audio track is added",
+      "aspect_ratio": "16:9",
+      "rights": "100% original or properly licensed assets",
+      "audience": "General audience; no made-for-kids designation unless genuinely applicable",
+      "safety": "No misleading metadata, spam, sexual, hateful, violent, or policy-evading content"
+    },
+    "issues": [],
+    "compliant": true,
+    "copyright_review_required": true,
+    "monetization_note": "Monetization depends on YouTube's policies, channel review, and YPP eligibility.",
+    "provenance_review_required_before_public_use": true
+  },
+  "performance_analysis": {
+    "status": "insufficient_data",
+    "summary": "No YouTube Analytics rows were available; a video-specific diagnosis is not possible yet.",
+    "diagnoses": [],
+    "caveat": "Import Analytics data after a video has enough impressions and watch history."
+  },
+  "next_video_improvement_plan": [
+    "Collect enough impressions and watch history before attributing low views to a title, thumbnail, or retention issue.",
+    "Test a different original premise and opening hook; do not infer performance from story genre alone."
+  ],
+  "analytics_data": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\data\\youtube_analytics.csv",
+  "recommended_publish_slots": [
+    "2026-12-07T18:30:00+00:00",
+    "2026-12-07T19:30:00+00:00",
+    "2026-12-07T20:30:00+00:00",
+    "2026-12-07T21:30:00+00:00"
+  ],
+  "publish": {
+    "status": "awaiting_owner_oauth_and_private_publish_opt_in",
+    "automatically_publish": false,
+    "privacy": "private",
+    "note": "The project does not publish automatically; owner-authorized OAuth and an explicit private-upload approval are required."
+  },
+  "next_actions": [
+    "Review each source and its license/provenance before public reuse.",
+    "Review the cut, voiceover, and attribution.",
+    "Import YouTube Analytics after owner-authorized OAuth setup to diagnose CTR, retention, and reach.",
+    "No channel rename, profile upload, or public upload is performed by this local pipeline."
+  ]
+}

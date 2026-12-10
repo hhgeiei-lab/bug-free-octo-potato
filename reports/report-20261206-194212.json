@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-12-06T19:42:12.252746+00:00",
+  "project": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio",
+  "idea": {
+    "title": "لاس فيغاس من الفضاء: 1972–2013 | لاندسات",
+    "angle": "اقرأ تغيّر المدينة عبر تسلسل زمني لبيانات لاندسات الفضائية، مع توضيح أن الألوان معالجة وليست ألواناً طبيعية.",
+    "format": "NASA satellite-data documentary",
+    "footage_query": "urban public space architecture",
+    "audience": "General audience; not made for kids",
+    "identity": "Beyond the Frame | ما وراء المشهد",
+    "safety": "NASA/USGS satellite observations; false-color processing disclosed; no AI-generated or cartoon scenes.",
+    "visual_source_type": "False-color satellite data visualization; not on-location camera footage."
+  },
+  "production": {
+    "status": "ready_for_review",
+    "footage_fetch": {
+      "status": "not_needed"
+    },
+    "footage_manifest": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\footage\\manifest.json",
+    "footage_clip_count": 1,
+    "visual_source_type": "False-color satellite data visualization; not on-location camera footage.",
+    "blocker": null,
+    "no_ai_generated_or_cartoon_scenes": true
+  },
+  "video": {
+    "path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\beyond-the-frame-20261206-194212.mp4",
+    "thumbnail_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\beyond-the-frame-20261206-194212.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 52.2,
+    "codec": "H.264",
+    "container": "MP4",
+    "audio": "Reviewed narration only",
+    "source": "NASA Landsat false-color satellite data time-lapse",
+    "source_clip_count": 1,
+    "visual_representation": "Processed satellite observations in false color; not on-location camera footage."
+  },
+  "narration": {
+    "status": "generated",
+    "voice": "ar-SA-HamedNeural",
+    "text_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\narration-script-20261206-194212.txt",
+    "audio_path": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\output\\narration-20261206-194212.mp3"
+  },
+  "source_attributions": [
+    {
+      "title": "Las Vegas Wide Timelapse, 1972-2013",
+      "creator": "NASA GSFC; Landsat data jointly managed by NASA and USGS",
+      "license": "NASA media guidelines (third-party exceptions apply)",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "source_url": "https://images.nasa.gov/details/GSFC_20120305_Landsat_m10715_Vegas_Wide",
+      "attribution": "Las Vegas Wide Timelapse, 1972-2013 — NASA GSFC; Landsat data jointly managed by NASA and USGS — NASA media guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/ — https://images.nasa.gov/details/GSFC_20120305_Landsat_m10715_Vegas_Wide",
+      "source_resolution": "1280x720"
+    }
+  ],
+  "ai_router": {
+    "configured_providers": [],
+    "status": "not_configured"
+  },
+  "policy": {
+    "requirements": {
+      "container": "MP4 (H.264)",
+      "resolution": "1920x1080 or better",
+      "frame_rate": "24-60 fps",
+      "audio": "Optional; exported videos are silent unless a cleared audio track is added",
+      "aspect_ratio": "16:9",
+      "rights": "100% original or properly licensed assets",
+      "audience": "General audience; no made-for-kids designation unless genuinely applicable",
+      "safety": "No misleading metadata, spam, sexual, hateful, violent, or policy-evading content"
+    },
+    "issues": [],
+    "compliant": true,
+    "copyright_review_required": true,
+    "monetization_note": "Monetization depends on YouTube's policies, channel review, and YPP eligibility.",
+    "provenance_review_required_before_public_use": true
+  },
+  "performance_analysis": {
+    "status": "insufficient_data",
+    "summary": "No YouTube Analytics rows were available; a video-specific diagnosis is not possible yet.",
+    "diagnoses": [],
+    "caveat": "Import Analytics data after a video has enough impressions and watch history."
+  },
+  "next_video_improvement_plan": [
+    "Collect enough impressions and watch history before attributing low views to a title, thumbnail, or retention issue.",
+    "Keep the real-footage documentary format varied by changing location, question, or visual evidence."
+  ],
+  "analytics_data": "C:\\Users\\lenovo\\Desktop\\YouTube-Auto-Studio\\data\\youtube_analytics.csv",
+  "recommended_publish_slots": [
+    "2026-12-06T18:30:00+00:00",
+    "2026-12-06T19:30:00+00:00",
+    "2026-12-06T20:30:00+00:00",
+    "2026-12-06T21:30:00+00:00"
+  ],
+  "publish": {
+    "status": "awaiting_owner_oauth_and_private_publish_opt_in",
+    "automatically_publish": false,
+    "privacy": "private",
+    "note": "OAuth and PUBLISH=true plus AUTO_PUBLISH_PRIVATE=true are required; public publishing is not supported."
+  },
+  "next_actions": [
+    "Review NASA/USGS source provenance and any third-party notices before public reuse.",
+    "Review the edit and its attribution.",
+    "Run py src\\sync_analytics.py to refresh actual YouTube Analytics after owner-authorized OAuth setup.",
+    "Private automatic uploads require OAuth, PUBLISH=true, and AUTO_PUBLISH_PRIVATE=true."
+  ]
+}

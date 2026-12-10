@@ -182,12 +182,12 @@ def render(plan: dict) -> dict:
                 ok, frame = capture.read()
             if not ok:
                 progress = frame_index / max(seconds * FPS - 1, 1)
-                y = np.linspace(0, 255, HEIGHT, dtype=np.uint8)[:, None]
+                y = np.linspace(0, 255, HEIGHT, dtype=np.uint16)
                 frame = np.zeros((HEIGHT, WIDTH, 3), dtype=np.uint8)
                 accent = ((90, 35, 50), (35, 55, 90), (55, 65, 75))[scene_index % 3]
-                frame[:, :, 0] = accent[0] + y[:, 0] // 8
-                frame[:, :, 1] = accent[1] + y[:, 0] // 12
-                frame[:, :, 2] = accent[2] + y[:, 0] // 10
+                frame[:, :, 0] = np.repeat(((accent[0] + y // 8)[:, None]), WIDTH, axis=1)
+                frame[:, :, 1] = np.repeat(((accent[1] + y // 12)[:, None]), WIDTH, axis=1)
+                frame[:, :, 2] = np.repeat(((accent[2] + y // 10)[:, None]), WIDTH, axis=1)
                 cx = int(WIDTH * (0.25 + 0.50 * progress))
                 cy = int(HEIGHT * 0.46)
                 cv2.circle(frame, (cx, cy), 150 + scene_index * 18, (10, 12, 25), -1)

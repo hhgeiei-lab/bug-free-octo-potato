@@ -63,7 +63,7 @@ def _get_provider_keys(provider_name: str) -> list[str]:
                 break
             else:
                 return keys
-        keys.append(key)
+        keys.append(_decode_secret(key))
         i += 1
         if i > 10:
             break

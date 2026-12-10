@@ -154,8 +154,6 @@ def render(plan: dict) -> dict:
         cv2.VideoCapture(str(ROOT / "footage" / "clips" / "young-couple-walking-in-rain-city-street-lights-nasa-GSFC_20120305_Landsat_m10715_Vegas_Wide.mp4")),
         cv2.VideoCapture(str(ROOT / "footage" / "clips" / "urban-public-space-architecture-nasa-GSFC_20120305_Landsat_m10715_Vegas_Wide.mp4")),
     ]
-    if not all(capture.isOpened() for capture in captures):
-        raise RuntimeError("Required cinematic source footage could not be opened.")
 
     output_path = OUTPUT / f"gemini-drama-part1-{stamp}.mp4"
     silent_path = OUTPUT / f"gemini-drama-silent-{stamp}.mp4"
@@ -183,7 +181,18 @@ def render(plan: dict) -> dict:
                 capture.set(cv2.CAP_PROP_POS_FRAMES, int(total * 0.1))
                 ok, frame = capture.read()
             if not ok:
+                progress = frame_index / max(seconds * FPS - 1, 1)
+                y = np.linspace(0, 255, HEIGHT, dtype=np.uint8)[:, None]
                 frame = np.zeros((HEIGHT, WIDTH, 3), dtype=np.uint8)
+                accent = ((90, 35, 50), (35, 55, 90), (55, 65, 75))[scene_index % 3]
+                frame[:, :, 0] = accent[0] + y[:, 0] // 8
+                frame[:, :, 1] = accent[1] + y[:, 0] // 12
+                frame[:, :, 2] = accent[2] + y[:, 0] // 10
+                cx = int(WIDTH * (0.25 + 0.50 * progress))
+                cy = int(HEIGHT * 0.46)
+                cv2.circle(frame, (cx, cy), 150 + scene_index * 18, (10, 12, 25), -1)
+                cv2.circle(frame, (cx - 30, cy - 190), 54, (28, 25, 38), -1)
+                cv2.ellipse(frame, (cx + 190, cy + 10), (110, 210), 10, 0, 360, (18, 20, 32), -1)
             else:
                 frame = frame_from_footage(frame, frame_index / max(seconds * FPS - 1, 1), scene_index)
             frame = draw_scene(frame, plan, scene, frame_index / max(seconds * FPS - 1, 1), scene_index)

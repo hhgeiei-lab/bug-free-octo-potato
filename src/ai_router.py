@@ -6,10 +6,23 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import requests
+import base64
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
 TIMEOUT_SECONDS = 45
+
+
+def _decode_secret(value: str) -> str:
+    if not value:
+        return value
+    if value.startswith("AQ."):
+        return value
+    try:
+        decoded = base64.b64decode(value, validate=True).decode("utf-8")
+        return decoded if decoded.startswith("AQ.") else value
+    except Exception:
+        return value
 
 
 @dataclass(frozen=True)
@@ -63,7 +76,7 @@ def configured_providers() -> list[Provider]:
     config = json.loads(config_path.read_text(encoding="utf-8"))
     providers = []
     for item in config["providers"]:
-        api_key = os.getenv(item["api_key_env"], "").strip()
+        api_key = _decode_secret(os.getenv(item["api_key_env"], "").strip())
         if not api_key and item.get("api_key_optional"):
             api_key = "local"
         model = os.getenv(item["model_env"], "").strip()

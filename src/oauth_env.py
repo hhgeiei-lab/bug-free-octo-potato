@@ -2,11 +2,24 @@ from pathlib import Path
 import os
 import json
 import tempfile
+import base64
+
+
+def _decode_if_base64(value: str) -> str:
+    if not value:
+        return value
+    if value.lstrip().startswith("{"):
+        return value
+    try:
+        decoded = base64.b64decode(value, validate=True).decode("utf-8")
+        return decoded if decoded.lstrip().startswith("{") or decoded.lstrip().startswith("[") else value
+    except Exception:
+        return value
 
 
 def get_secret_path() -> Path:
     """Get path to client_secret.json, writing from YOUTUBE_CLIENT_SECRET_JSON env var if local file missing."""
-    secret_env = os.getenv("YOUTUBE_CLIENT_SECRET_JSON")
+    secret_env = _decode_if_base64(os.getenv("YOUTUBE_CLIENT_SECRET_JSON", ""))
     local_default = Path("oauth/client_secret.json")
     if not local_default.exists() and secret_env:
         local_default.parent.mkdir(parents=True, exist_ok=True)
@@ -24,7 +37,7 @@ def get_secret_path() -> Path:
 def get_token_path(token_name: str = "oauth/token.json") -> Path:
     """Get path to token.json, writing from YOUTUBE_TOKEN_JSON or YOUTUBE_ANALYTICS_TOKEN_JSON env var if local file missing."""
     env_var_name = "YOUTUBE_ANALYTICS_TOKEN_JSON" if "analytics" in token_name else "YOUTUBE_TOKEN_JSON"
-    token_env = os.getenv(env_var_name)
+    token_env = _decode_if_base64(os.getenv(env_var_name, ""))
     local_default = Path(token_name)
     if not local_default.exists() and token_env:
         local_default.parent.mkdir(parents=True, exist_ok=True)
